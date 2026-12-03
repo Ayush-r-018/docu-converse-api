@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+palmmind.db
+*.sqlite
+*.sqlite3
+uploads/
+/models/
+.vscode/
+# Local backups and test files
+palmmind_before_cleanup.db
+test_document.txt
+*.snapshot
+*.db-shm
+*.db-wal
